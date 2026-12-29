@@ -1,0 +1,8 @@
+{
+  "id": "itry.toybox",
+  "name": "ToyBox",
+  "version": "1.0.0",
+  "author": "itry",
+  "entryAssembly": "ToyBox.dll",
+  "entryClass": "ToyBox.Mod"
+}
